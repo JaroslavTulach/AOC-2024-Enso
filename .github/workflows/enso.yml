@@ -19,13 +19,13 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Download ensoup
-        run: wget https://github.com/enso-org/enso/releases/download/2024.4.2/enso-launcher-2024.4.2-linux-amd64.tar.gz
+        run: wget https://github.com/enso-org/enso/releases/download/2025.2.4/enso-launcher-2025.2.4-linux-amd64.tar.gz
 
       - name: Untar ensoup
-        run: tar fxvz enso-launcher-2024.4.2-linux-amd64.tar.gz
+        run: tar fxvz enso-launcher-2025.2.4-linux-amd64.tar.gz
 
       - name: Install Enso
-        run: ./enso/bin/ensoup install engine 2024.4.2 --hide-progress
+        run: ./enso/bin/ensoup install engine 2025.2.4 --hide-progress
         
       - name: List Enso compoonents
         run: ./enso/bin/ensoup list
